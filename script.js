@@ -32,9 +32,9 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('scroll', function () {
         const currentScroll = window.pageYOffset;
         if (currentScroll > 100) {
-            header.style.background = 'rgba(15, 15, 18, 0.98)';
+            header.style.background = 'linear-gradient(135deg, rgba(139, 0, 0, 0.98), rgba(0, 100, 0, 0.98))';
         } else {
-            header.style.background = 'rgba(15, 15, 18, 0.85)';
+            header.style.background = 'linear-gradient(135deg, rgba(139, 0, 0, 0.95), rgba(0, 100, 0, 0.95))';
         }
         lastScroll = currentScroll;
     });
